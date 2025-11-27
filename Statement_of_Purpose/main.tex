@@ -1,0 +1,150 @@
+% main.tex -- Statement of Purpose template
+% Compile with: pdflatex main.tex (or xelatex/lualatex if you add custom fonts)
+\documentclass[11pt,a4paper]{article}
+
+% -----------------------------
+% Packages & page setup
+% -----------------------------
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{parskip}     % space between paragraphs
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{enumitem}
+
+\geometry{
+    left=1in,
+    right=1in,
+    top=1in,
+    bottom=1in
+}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue,
+    pdftitle={Statement of Purpose},
+    pdfauthor={Your Name}
+}
+
+% -----------------------------
+% Customization: Edit these
+% -----------------------------
+\newcommand{\ApplicantName}{Kai Speidel}
+\newcommand{\Program}{Master of Science in Cognitive Systems}
+\newcommand{\Institution}{Potsdam University}
+\newcommand{\Field}{Cognitive Systems}
+\newcommand{\Email}{kaispeidel@tuta.io}
+\newcommand{\UniEmail}{kai.speidel@uni-potsdam.de}
+\newcommand{\Phone}{}
+\newcommand{\Website}{\href{https://kaispeide.com}{kaispeidel.com}}
+\newcommand{\Address}{Potsdam/Berlin, Germany}
+
+% -----------------------------
+% Typography & section style
+% -----------------------------
+\setstretch{1.08}
+\renewcommand{\familydefault}{\sfdefault} % sans-serif body
+\titleformat{\section}{\large\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+
+\newcommand{\ContactLine}{
+    \small
+    \color{gray}
+    \texttt{\Email} \quad\textbullet\quad \texttt{\Phone} \quad\textbullet\quad \texttt{\Website} \quad\textbullet\quad \texttt{\Address}
+}
+
+% -----------------------------
+% Document
+% -----------------------------
+\begin{document}
+
+% Header: Name and contact
+\begin{center}
+    {\LARGE \textbf{\ApplicantName}}\\[6pt]
+    \ContactLine
+    \vspace{6pt}
+
+    \hrule height 1pt
+    \vspace{10pt}
+
+    {\Large \textbf{Statement of Purpose}}\\
+    {\small for an Exchange Semester during my \textbf{\Program} at \textbf{\Institution}}
+\end{center}
+
+\vspace{8pt}
+
+% Date & optional recipient line
+\noindent\textit{Date:} \today
+
+\vspace{10pt}
+
+% -----------------------------
+% Main content template
+% -----------------------------
+
+% Introductory paragraph (hook + motivation)
+\section*{Introduction}
+I'm applying for an exchange semester during my Master studies in Cognitive Systems to immerse myself in a new research environment and deepen my understanding of cognitive science and AI from an international perspective. My exchange semester at NTU Singapore was truly transformative. It reshaped not just my academic direction but my entire approach to learning. That experience convinced me that intellectual growth happens best when you're exposed to different educational systems, research traditions, and perspectives. Now, I want to build on that foundation by spending a semester in Japan or South Korea, where I can engage with cutting-edge AI and cognitive systems research while continuing to develop the international collaborations that have become central to who I am as a researcher.
+
+% Academic background
+\section*{Der Wert meines Austauschsemesters in Singapur}
+Mein Austauschsemester an der NTU Singapur (August bis Dezember 2024) war transformativ. Über die akademische Strenge hinaus hat es mich mit einem Bildungsmodell vertraut gemacht, das Breite und Flexibilität betont. Ich konnte interdisziplinäre Kurse belegen, die in meinem Heimatprogramm nicht möglich gewesen wären, und mein Verständnis dafür vertiefen, wie sich Kognitive Wissenschaft mit Ingenieurwissenschaften, Philosophie und Design verschränkt.
+
+Ein entscheidender Moment kam, als ich einen Kurs in Natural Language Processing (NLP) an der NTU belegte. Dieser Kurs kristallisierte mein Interesse an kognitiven Systemen und Sprachverständnis und gab mir sowohl die technische Grundlage als auch die intellektuelle Motivation, meinen Master of Science in Cognitive Systems an der Universität Potsdam zu verfolgen. Jetzt baue ich im Rahmen meines Masterstudiums auf dieser Grundlage mit einem Advanced NLP Kurs auf und demonstriere damit eine kohärente und zielgerichtete akademische Laufbahn, die mein Bachelor und Masterstudium verbindet. Noch wichtiger habe ich gelernt, dass intellektuelles Wachstum in vielfältigen Umgebungen gedeiht, in denen Kommilitoninnen und Kommilitonen unterschiedliche kulturelle Perspektiven und Lösungsansätze mitbringen.
+
+Diese Erfahrung hat greifbare akademische und berufliche Vorteile gebracht. Ich habe starke Beziehungen zu Professorinnen und Professoren aufgebaut, was sich in meinen Empfehlungsschreiben widerspiegelt. Diese Beziehungen gehen über individuelle Noten hinaus und sprechen für meine Fähigkeit zu sinnvoller akademischer Zusammenarbeit. Darüber hinaus nahm ich an der Exchange Fair in Singapur teil, eine Erfahrung, die mich dazu motivierte, als Botschafterin für internationalen Studentenaustausch zu fungieren. Diese Initiative hat zu erhöhten Anmeldezahlen von Austauschstudierenden an der Tilburg University beigetragen und zeigt, dass auch kleinere Institutionen talentierte Personen aus verschiedenen Kulturen anziehen können, wenn sie aktiv internationale Verbindungen fördern.
+
+Diese Ergebnisse unterstreichen eine wichtige Erkenntnis: Austauschsemester schaffen Wert nicht nur für die einzelne Studentin oder den einzelnen Studenten, sondern auch für die Gast und Heimatuniversitäten. Sie schaffen Netzwerke und fördern interkulturelle Forschungszusammenarbeit.
+
+% Research / professional experience
+\section*{Meine aktuelle akademische und berufliche Laufbahn}
+Ich verfolge derzeit einen Master of Science in Cognitive Systems an der Universität Potsdam und schließe gleichzeitig meinen Bachelor in Cognitive Science and Artificial Intelligence an der Tilburg University ab. Meine Thesisarbeit konzentriert sich auf Agent Based Modeling von autonomen Luftfahrzeugen zur Waldbrandbekämpfung, ein Projekt, das mein Engagement für ethische und nachhaltige KI Anwendungen unterstreicht. Um meine Forschung zu ergänzen, habe ich praktische Erfahrung als Teaching Assistant an der Tilburg University gesammelt, wo ich Studierende in grundlegenden KI Kursen unterstütze. Kürzlich habe ich auch als Werkstudentin bei GFE Media begonnen, wo ich Machine Learning und Datenanalyse Techniken auf reale Probleme anwende.
+
+Diese Erfahrungen haben meine Überzeugung gefestigt, dass die wirkungsvollste Forschung an der Schnittstelle von Theorie, praktischer Anwendung und internationaler Zusammenarbeit entsteht.
+
+% Research interests and fit with the program
+\section*{Warum Japan oder Südkorea? Warum jetzt?}
+Japan und Südkorea sind globale Führungskräfte in KI Forschung, Robotik und Human Computer Interaction – Felder, die zentral für mein Studium in Cognitive Systems sind. Beide Länder bieten einzigartige Perspektiven: Japans Integration von kognitiver Wissenschaft mit Robotik und ethischer KI sowie Südkoreas Innovation in KI Infrastruktur und interdisziplinären Forschungszentren. Ein Austauschsemester an einem dieser Orte würde mir ermöglichen:
+
+\begin{itemize}[leftmargin=*, nosep]
+    \item Mich mit Spitzenforschung in KI und kognitiven Systemen in einer nicht englischsprachigen Umgebung auseinanderzusetzen und damit sowohl meine technischen Fähigkeiten als auch meine kulturelle Kompetenz zu vertiefen
+    \item Zugang zu spezialisierten Kursen und Laboren zu erhalten, die meine duale Studienstruktur ergänzen
+    \item Professionelle Netzwerke in ostasiatic KI Forschungscommunities aufzubauen und damit meine Möglichkeiten nach dem Studium zu erweitern
+    \item Die Entwicklung des interkulturellen Lernens fortzuführen, die sich bereits während meines Austauschsemesters in Singapur als wertvoll erwiesen hat
+\end{itemize}
+
+Darüber hinaus bin ich verpflichtet, gegenseitigen internationalen Austausch zu fördern. Genauso wie mein Austauschsemester in Singapur mich dazu motivierte, die Mobilität eingehender Studierender an der Tilburg zu unterstützen, beabsichtige ich, deutsche und europäische akademische Partnerschaften während meines Aufenthalts in Asien aktiv zu fördern und damit Forschungscommunities zu verbinden und zukünftige Forscherinnen und Forscher zu inspirieren.
+
+% Career goals
+\section*{Auswirkungen und langfristige Vision}
+Meine Vision ist es, eine Forscherin und Wegweiserin zu werden, die Kulturen und Disziplinen in KI und kognitiver Wissenschaft verbindet. Das Austauschsemester ist nicht nur ein weiterer Leistungsvermerk. Es ist ein strategischer Schritt in Richtung dieses Ziels. Durch das Studium in Japan oder Südkorea werde ich mein Verständnis dafür vertiefen, wie verschiedene Forschungstraditionen ähnliche Probleme angehen. Dies wird mir ermöglichen, später internationale Forschungsinitiativen zu leiten, die sich mit globalen Herausforderungen in KI Sicherheit, ethischer KI Anwendung und Mensch KI Interaktion befassen.
+
+Ich bin überzeugt, dass mein bisheriges Austauschsemester sowohl meine Fähigkeit als auch mein Engagement für internationale akademische Zusammenarbeit demonstriert hat. Dieses zweite Austauschsemester wird diese Erfahrung festigen und erweitern und mich dadurch positionieren, um sinnvolle Beiträge zur globalen kognitiven Wissenschaft und KI Forschungscommunity zu leisten.
+
+% Closing
+\section*{Fazit}
+Ich bringe einen starken akademischen Hintergrund, praktische Forschungserfahrung und ein Engagement für interdisziplinäre Zusammenarbeit mit. Die Kombination aus Kursen, Forschungsmöglichkeiten und Betreuung an der \Institution{} wird mir ermöglichen, mich zu einer Forscherin zu entwickeln, die bereit ist, sinnvolle Beiträge zu \Field{} zu leisten. Ich danke Ihnen für die Berücksichtigung meiner Bewerbung.
+
+\vspace{20pt}
+\noindent Mit freundlichen Grüßen,\\[12pt]
+\noindent \textbf{\ApplicantName}
+
+% Optional: Attachments
+\vspace{6pt}
+\noindent Anlage: Lebenslauf, Zeugnisse, Empfehlungsschreiben
+
+% -----------------------------
+% Notes (optional advice for customization)
+% -----------------------------
+% Tips:
+% - Personalize each paragraph: specific projects, anecdotes, and faculty names.
+% - Replace placeholders indicated by square brackets with your details.
+% - Keep the overall document to one page when possible for clarity and impact.
+% - Consider using xelatex if you want to load custom fonts (remove inputenc then).
+\end{document}

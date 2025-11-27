@@ -1,0 +1,113 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{graphicx}
+
+% Geometry settings
+\geometry{
+    left=2cm,
+    right=2cm,
+    top=1.5cm,
+    bottom=1.5cm
+}
+
+% Color definitions
+\definecolor{darkblue}{RGB}{0,51,102}
+
+% Remove default page style
+\pagestyle{empty}
+
+% Section format
+\renewcommand{\section}[1]{%
+\vspace{0.4cm}%
+{\Large\textbf{\textcolor{darkblue}{#1}}}%
+\vspace{0.1cm}%
+{\color{darkblue}\hrule}%
+\vspace{0.25cm}%
+}
+
+\begin{document}
+
+% Header
+\begin{minipage}[t]{0.65\textwidth}
+    {\LARGE\textbf{Kai Speidel}}\\
+    \vspace{0.15cm}
+    \small
+    \href{mailto:kai.speidel@uni-potsdam.de}{kai.speidel@uni-potsdam.de} $\cdot$
+    \href{https://linkedin.com}{LinkedIn} $\cdot$ 
+    \href{https://github.com}{GitHub} $\cdot$ 
+    \href{https://kaispeidel.com}{Personal Portfolio}
+    
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.3\textwidth}
+    \raggedleft
+    \fbox{\includegraphics[width=2.8cm,height=3.5cm,keepaspectratio]{photo.jpeg}}
+\end{minipage}
+
+\vspace{0.25cm}
+
+% Education
+\section{Education}
+
+\begin{tabularx}{\textwidth}{@{}p{3.2cm}X@{}}
+\textbf{2025 -- 2027} & \textbf{Master of Science in Cognitive Systems} \\
+& University of Potsdam, Germany \\[0.15cm]
+
+\textbf{2022 -- 2025} & \textbf{Bachelor of Science in Cognitive Science and Artificial Intelligence} \\
+& Tilburg University, Netherlands \\
+& \textit{Graduated with Distinction - GPA: 7.66/10} \\
+& \href{https://kaispeidel.com/papers/FinalThesisSubmissionKaiSpeidel.pdf}{Thesis: Agent-Based Modeling of Autonomous Aerial Wildfire Suppression}\\[0.15cm]
+
+\textbf{Aug -- Dec 2024} & \textbf{Exchange Semester / Minor} \\
+& Nanyang Technological University (NTU), Singapore \\
+\end{tabularx}
+
+\vspace{0.2cm}
+
+% Work Experience
+\section{Work Experience}
+
+\begin{tabularx}{\textwidth}{@{}p{3.2cm}X@{}}
+\textbf{Nov 2025 -- Present} & \textbf{Working Student (Werkstudent)} \\
+& \href{https://www.gfe.digital/}{GFE Media}\\[0.15cm]
+
+\textbf{Feb 2025 -- Jun 2025} & \textbf{Teaching Assistant for AI2} \\
+& Tilburg University, Netherlands \\
+\end{tabularx}
+
+\vspace{0.2cm}
+
+% Awards & Achievements
+\section{Awards \& Achievements}
+
+\begin{tabularx}{\textwidth}{@{}p{3.2cm}X@{}}
+\textbf{2025} & \textbf{Local Winner} \\
+& Digi EDU Hack -- AI for Education \\[0.15cm]
+
+\textbf{2024} & \textbf{Top 5 Placement} \\
+& Tilburg University Startup Challenge \\[0.15cm]
+
+\textbf{2024} & \textbf{3rd Place} \\
+& Brain-Interface Hackathon \\
+\end{tabularx}
+
+\vspace{0.2cm}
+
+% Skills
+\section{Skills}
+
+\begin{tabularx}{\textwidth}{@{}p{3.2cm}X@{}}
+\textbf{Programming} & Python, Arduino, HTML, JavaScript, NetLogo, Prolog, CSS \\[0.15cm]
+
+\textbf{Languages} & German (Native/C2), English (Fluent/C1), Dutch (A2), Spanish (A1) \\[0.15cm]
+
+\textbf{Tools \& Technologies} & Git, VS Code, Stable Diffusion, Scikit-Learn, NumPy, Pandas, PyTorch, LangChain, Ollama, Agentic AI \\
+\end{tabularx}
+
+\end{document}
